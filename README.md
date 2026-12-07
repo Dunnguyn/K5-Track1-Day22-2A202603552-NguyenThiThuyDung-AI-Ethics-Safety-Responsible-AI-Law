@@ -83,7 +83,7 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 | [`ngay-22/`](ngay-22/) | Bài làm của bạn: **mục 2–6** theo đúng khung bài nộp, cộng AI log |
 | [`docs/`](docs/) | Hướng dẫn từng bước |
 | [`scripts/`](scripts/) | Script tự kiểm `kiem_nop_bai.py` |
-| [RUBRIC.md](RUBRIC.md) · [SUBMISSION.md](SUBMISSION.md) · [CHECKPOINTS.md](CHECKPOINTS.md) | Tiêu chí chấm · cách nộp · điểm tự kiểm từng chặng |
+| [RUBRIC.md](RUBRIC.md) · [SUBMISSION.md](SUBMISSION.md) · [CHECKPOINTS.md](CHECKPOINTS.md) | Thang 100 điểm · cách nộp · điểm tự kiểm từng chặng |
 
 ## 1. Thông tin đầu bài
 

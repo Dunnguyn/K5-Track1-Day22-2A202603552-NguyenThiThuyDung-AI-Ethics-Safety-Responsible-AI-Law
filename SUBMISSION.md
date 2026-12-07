@@ -13,7 +13,7 @@ python3 scripts/kiem_nop_bai.py
 
 | Mốc | File phải có | Chấm |
 |---|---|---|
-| Hạn nộp trên LMS | `README.md` (mục 1); `ngay-22/2-industry-snapshot.md`, `3-case-1.md`, `4-case-2.md`, `5-case-3.md` (có nội dung hoặc ghi không làm), `6-bang-tong-hop-ban.md`, `AI_SUPPORT_LOG.md` | [Lab 22](RUBRIC.md#lab-22-cá-nhân) |
+| Hạn nộp trên LMS | `README.md` (mục 1); `ngay-22/2-industry-snapshot.md`, `3-case-1.md`, `4-case-2.md`, `5-case-3.md` (có nội dung hoặc ghi không làm), `6-bang-tong-hop-ban.md`, `AI_SUPPORT_LOG.md` | [Lab 22, 100 điểm](RUBRIC.md#lab-22-cá-nhân-100-điểm) |
 
 Cấu trúc sau khi làm xong, đánh số theo đúng 6 mục của khung bài nộp:
 

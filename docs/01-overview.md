@@ -26,6 +26,17 @@ Industry Risk Snapshot  →  Brief Case (7 mục, có nguồn)  →  Harm Map Wo
                                      Bảng tổng hợp của bàn (pattern giữa các ngành)
 ```
 
+| Phần trong file nộp | Bạn làm gì | Điểm |
+|---|---|---|
+| §1 Thông tin đầu bài | Họ và tên, mã học viên, lớp, đúng một ngành | 5 |
+| §2 Industry Risk Snapshot | 4 dòng, mỗi dòng có đánh giá và lý do | 15 |
+| §3–5 Brief Case | 2–3 case thật cùng ngành, đủ 7 mục, mỗi số liệu có nguồn | 25 |
+| §3–5 Harm Map Worksheet | Đủ 11 trường mỗi case, chấm có căn cứ hoặc ghi "Chưa đủ dữ liệu để đánh giá" | 35 |
+| §6 Bảng tổng hợp của bàn | 4 kết luận, mỗi kết luận có case dẫn chứng | 15 |
+| AI log | Việc AI làm, việc bạn làm, bạn kiểm lại thế nào | 5 |
+
+Chi tiết từng mức điểm ở [RUBRIC.md](../RUBRIC.md). Bài chấm cách bạn dùng bằng chứng: ghi trung thực "Chưa đủ dữ liệu để đánh giá" vẫn đủ điểm; chấm bằng cảm tính thì không.
+
 ## Sáu luật của bài
 
 1. **Case có thật, cùng một ngành.** Hai bài báo kể cùng một sự kiện vẫn là **một** case.
