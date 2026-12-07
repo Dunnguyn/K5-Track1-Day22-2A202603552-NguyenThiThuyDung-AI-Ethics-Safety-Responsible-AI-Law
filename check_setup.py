@@ -20,7 +20,8 @@ try:
                             text=True, timeout=10).stdout
 except (OSError, subprocess.SubprocessError):
     origin = ""
-if "VinUni-AI20k/K5-Track1-Day22-AI-Risk-Case-Study" in origin:
+if any(ten in origin for ten in ["VinUni-AI20k/K5-Track1-Day22-AI-Ethics-Safety-Responsible-AI-Law",
+                                 "VinUni-AI20k/K5-Track1-Day22-AI-Risk-Case-Study"]):
     print("! Đây là repo đề của lớp, bạn sẽ không push được. Tạo repo của bạn bằng "
           "Use this template theo SUBMISSION.md rồi clone repo đó.")
 print("Sẵn sàng" if ok else "Chưa sẵn sàng: kiểm lại repo đã tạo từ template chưa")

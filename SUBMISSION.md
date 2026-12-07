@@ -1,6 +1,6 @@
 # Nộp bài · Ngày 22
 
-1. Từ repo lớp, chọn **Use this template → Create a new repository**. Tạo repo **Public** tên `K5-Track1-Day22-MaHocVien-HoVaTen`, viết không dấu, không cách; ví dụ `K5-Track1-Day22-2A20260000-NguyenVanAn`. Không có nút template thì tạo repo riêng rồi sao chép nội dung repo lớp. Clone về máy và chạy `python3 check_setup.py`.
+1. Từ repo lớp [VinUni-AI20k/K5-Track1-Day22-AI-Ethics-Safety-Responsible-AI-Law](https://github.com/VinUni-AI20k/K5-Track1-Day22-AI-Ethics-Safety-Responsible-AI-Law), chọn **Use this template → Create a new repository**. Tạo repo **Public** tên `K5-Track1-Day22-MaHocVien-HoVaTen`, viết không dấu, không cách; ví dụ `K5-Track1-Day22-2501234-NguyenVanAn`. Không có nút template thì tạo repo riêng rồi sao chép nội dung repo lớp. Clone về máy và chạy `python3 check_setup.py`.
 2. Làm trên nhánh `main` của repo bạn. Không mở pull request vào repo đề bài.
 3. Commit case 1 trước khi sang Bài tập 2. Case 2–3 làm tiếp ở nhà, commit sau mỗi case.
 4. Trước khi đẩy lần cuối:
@@ -9,7 +9,7 @@
 python3 scripts/kiem_nop_bai.py
 ```
 
-5. Dán link repo vào bài **Lab Submission** của ngày 22 trên LMS, trước hạn hiển thị trên LMS. TA chấm commit cuối cùng trước hạn đó. Link có dạng `https://github.com/ten-github-cua-ban/K5-Track1-Day22-2A20260000-NguyenVanAn`.
+5. Dán link repo vào bài **Lab Submission** của ngày 22 trên LMS, trước hạn hiển thị trên LMS. TA chấm commit cuối cùng trước hạn đó. Link có dạng `https://github.com/ten-github-cua-ban/K5-Track1-Day22-2501234-NguyenVanAn`.
 
 | Mốc | File phải có | Chấm |
 |---|---|---|
@@ -18,7 +18,7 @@ python3 scripts/kiem_nop_bai.py
 Cấu trúc sau khi làm xong, đánh số theo đúng 6 mục của khung bài nộp:
 
 ```
-K5-Track1-Day22-2A20260000-NguyenVanAn/
+K5-Track1-Day22-2501234-NguyenVanAn/
 ├── README.md                    ← mục 1: họ tên, mã HV, lớp, ngành đã chọn
 └── ngay-22/
     ├── 2-industry-snapshot.md   ← mục 2
