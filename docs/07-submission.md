@@ -4,7 +4,7 @@
 
 1. Tìm thêm 1–2 case **khác sự kiện** với case 1, trong **cùng ngành**.
 2. Điền `ngay-22/4-case-2.md` (bắt buộc) và `ngay-22/5-case-3.md` (nếu làm), theo đúng [Bước 3a](04-brief-case.md) rồi [Bước 3b](05-harm-map.md).
-3. Không làm case 3 thì xóa nội dung `5-case-3.md` và chỉ để dòng `Không làm case 3.`
+3. Không làm case 3 thì xóa nội dung `5-case-3.md` và chỉ để dòng `Không làm case 3.` Case 3 không cộng điểm và không kéo điểm xuống, nhưng case 3 bịa vẫn bị trừ điểm nặng như case 1–2 (xem [RUBRIC](../RUBRIC.md)).
 4. Đọc lại Snapshot ở `2-industry-snapshot.md`. Nếu case mới cho thấy đánh giá ban đầu sai, sửa và ghi lý do ngay trong ô đó.
 5. Commit sau mỗi case.
 
@@ -18,7 +18,7 @@ Ghi vào `ngay-22/AI_SUPPORT_LOG.md` việc AI làm, việc bạn làm, và bạ
 | Giải thích thuật ngữ | Giải thích "disparate impact" | Đọc lại trong nguồn gốc | Khớp |
 | Tóm tắt nguồn dài | Tóm tắt báo cáo 40 trang | Tự đọc lại mục có con số | AI ghi sai năm, sửa lại theo báo cáo |
 
-Không dùng AI thì ghi một dòng `Không dùng AI trong bài này.` Không trừ điểm vì dùng AI. Chỉ trừ khi khai thiếu, hoặc đưa số liệu, link AI gợi ý vào bài mà không kiểm.
+Không dùng AI thì ghi một dòng `Không dùng AI trong bài này.` Không trừ điểm vì dùng AI. Chỉ trừ khi khai thiếu (một dòng "dùng ChatGPT" là khai thiếu), hoặc đưa số liệu, link AI gợi ý vào bài mà không kiểm.
 
 ### Cách nộp
 
@@ -44,7 +44,6 @@ Câu hỏi tự soi và tiêu chí chấm nằm ở [RUBRIC.md](../RUBRIC.md). C
 | 92–95 | 03:47–03:50 | Giảng viên chốt |
 | 95–105 | 03:50–04:00 | Tổng kết buổi học |
 
-Hết giờ mà Harm Map case 1 chưa xong: ưu tiên đủ trường 1–6 và ghi trung thực trường 7–10, để kịp sang Bài tập 2. Không bỏ phần nguồn ở Brief Case.
 
 ## Mang về sau khóa học
 

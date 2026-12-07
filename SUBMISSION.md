@@ -9,7 +9,7 @@
 python3 scripts/kiem_nop_bai.py
 ```
 
-5. Dán link repo vào bài **Lab Submission** của ngày 22 trên LMS, trước hạn hiển thị trên LMS. Link có dạng `https://github.com/ten-github-cua-ban/K5-Track1-Day22-2A20260000-NguyenVanAn`.
+5. Dán link repo vào bài **Lab Submission** của ngày 22 trên LMS, trước hạn hiển thị trên LMS. TA chấm commit cuối cùng trước hạn đó. Link có dạng `https://github.com/ten-github-cua-ban/K5-Track1-Day22-2A20260000-NguyenVanAn`.
 
 | Mốc | File phải có | Chấm |
 |---|---|---|
@@ -31,4 +31,4 @@ K5-Track1-Day22-2A20260000-NguyenVanAn/
 
 Bảng tổng hợp là kết quả chung của bàn, nhưng **mỗi người** chép vào `6-bang-tong-hop-ban.md` của repo mình và tự nộp link repo của mình.
 
-Mở link repo bằng cửa sổ ẩn danh trước khi nộp để chắc chắn giảng viên đọc được. Không đưa dữ liệu cá nhân thật của ai vào repo Public.
+Mở link repo bằng cửa sổ ẩn danh trước khi nộp để chắc chắn giảng viên đọc được. Không đưa thông tin cá nhân của người khác vào repo Public; họ tên và mã học viên của bạn ở mục 1 thì cần có.

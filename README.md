@@ -9,7 +9,7 @@
 
 ---
 
-> **Case phải có thật, mỗi số liệu phải có nguồn.** Không bịa case, không chấm mức độ bằng cảm tính. Không đưa dữ liệu cá nhân thật của ứng viên, bệnh nhân, học sinh hay người dùng nào vào repo Public.
+> **Case phải có thật, mỗi số liệu phải có nguồn.** Không bịa case, không chấm mức độ bằng cảm tính. Repo là Public: không đưa thông tin cá nhân của ứng viên, bệnh nhân, học sinh hay người dùng nào ngoài những gì nguồn đã công khai.
 
 Bạn chọn một ngành, chấm nhanh rủi ro của ngành đó, rồi phân tích 2–3 case AI **có thật** trong ngành bằng **Brief Case** và **Harm Map Worksheet**. Sau đó cả bàn ghép case của từng người lại để tìm pattern chung.
 
@@ -40,7 +40,7 @@ $env:PYTHONUTF8 = "1"
 py check_setup.py
 ```
 
-Không muốn dùng máy? Bạn vẫn làm được toàn bộ bài trên giao diện GitHub (bút chì **Edit** → **Commit changes**); chỉ bỏ qua bước chạy script.
+Không muốn dùng máy? Bạn vẫn làm được toàn bộ bài trên giao diện GitHub (bút chì **Edit** → **Commit changes**). Thay cho script, mở tab **Preview** kiểm từng bảng hiện đủ cột và không còn ô trống.
 
 2. Đọc [đề bài và cách làm](docs/01-overview.md), rồi xem [ví dụ mẫu case Amazon](docs/02-example.md).
 
@@ -74,6 +74,7 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 2. Với mỗi case: **Brief Case trước, Harm Map sau.** Harm Map chỉ được dựa trên những gì Brief Case đã có nguồn.
 3. Severity, Scale, Probability, Frequency **chỉ chấm khi có số liệu hoặc nguồn**; thiếu thì ghi đúng câu `Chưa đủ dữ liệu để đánh giá`.
 4. Commit case 1 trước khi sang Bài tập 2, để bàn làm việc trên bản bạn đã lưu.
+5. **Không bịa.** Case không có thật, hoặc con số mà nguồn đã dẫn không hề nói tới: mất toàn bộ điểm Brief Case và Harm Map (60 điểm), kể cả khi đó là case 3. Ghi `Chưa đủ dữ liệu để đánh giá` không bị trừ điểm.
 
 ## Cấu trúc repo
 
@@ -83,7 +84,7 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 | [`ngay-22/`](ngay-22/) | Bài làm của bạn: **mục 2–6** theo đúng khung bài nộp, cộng AI log |
 | [`docs/`](docs/) | Hướng dẫn từng bước |
 | [`scripts/`](scripts/) | Script tự kiểm `kiem_nop_bai.py` |
-| [RUBRIC.md](RUBRIC.md) · [SUBMISSION.md](SUBMISSION.md) · [CHECKPOINTS.md](CHECKPOINTS.md) | Thang 100 điểm · cách nộp · điểm tự kiểm từng chặng |
+| [RUBRIC.md](RUBRIC.md) · [SUBMISSION.md](SUBMISSION.md) · [CHECKPOINTS.md](CHECKPOINTS.md) | Thang 100 điểm và cách chấm · cách nộp · điểm tự kiểm từng chặng |
 
 ## 1. Thông tin đầu bài
 

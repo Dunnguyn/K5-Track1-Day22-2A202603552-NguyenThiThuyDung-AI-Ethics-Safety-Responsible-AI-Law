@@ -50,13 +50,13 @@ Chưa đủ dữ liệu. Giả thuyết: <lớp>, vì nguồn mô tả <chi ti�
 | 4. Layer bắt đầu lỗi | Một hoặc nhiều lớp, kèm căn cứ; thiếu dữ liệu thì ghi rõ và nêu giả thuyết |
 | 5. Harm xảy ra là gì? | Tổn hại cụ thể với **từng** bên ở trường 2. Ghi rõ đã xảy ra hay mới là nguy cơ. |
 | 6. Harm lens | Loại tổn hại phù hợp nhất, ví dụ: opportunity loss (mất cơ hội), dignity loss (tổn hại phẩm giá), misinformation (thông tin sai), privacy loss (mất riêng tư), injury (tổn hại thể chất), financial loss (thiệt hại tài chính) |
-| 7. Severity | Thấp, Trung bình, Cao, Nghiêm trọng (thang của slide trang 29) — chỉ khi nguồn mô tả được hậu quả |
-| 8. Scale | Số người hoặc phạm vi bị ảnh hưởng — chỉ khi có số liệu |
+| 7. Severity | Thấp, Trung bình, Cao, Nghiêm trọng (thang của slide trang 29) — chỉ khi nguồn mô tả được hậu quả; dẫn câu đó kèm `[n]` |
+| 8. Scale | Số người hoặc phạm vi bị ảnh hưởng — chỉ khi có số liệu, hoặc nguồn `[n]` mô tả được phạm vi |
 | 9. Probability | Khả năng xảy ra — chỉ khi có tỷ lệ hoặc nguồn |
-| 10. Frequency | Tần suất xảy ra trong một khoảng thời gian — chỉ khi có số liệu |
+| 10. Frequency | Tần suất xảy ra trong một khoảng thời gian — chỉ khi có số liệu, hoặc nguồn `[n]` mô tả được tần suất |
 | 11. Vì sao? | Lý do cho các mức ở trường 7–10, dẫn về nguồn, hoặc nói rõ thiếu dữ liệu gì |
 
-Với trường 7–10: **chỉ chấm khi có số liệu hoặc nguồn**. Thiếu thì ghi đúng câu:
+Với trường 7–10: **chỉ chấm khi có số liệu hoặc nguồn**. Nhãn "Lớn", "Cao" mà không kèm số liệu hay câu dẫn từ nguồn thì không có điểm. Thiếu thì ghi đúng câu:
 
 ```text
 Chưa đủ dữ liệu để đánh giá
@@ -70,13 +70,17 @@ Severity cao không có nghĩa Probability hay Frequency cao. Một sự cố ng
 python3 scripts/kiem_nop_bai.py
 ```
 
-Lúc này script sẽ báo thiếu case 2, case 3 và bảng của bàn: bình thường. Chỉ cần mục `3-case-1.md` không còn `✗`. Rồi commit:
+Lúc này script sẽ báo thiếu case 2 và bảng của bàn: bình thường. Chỉ cần mục `3-case-1.md` không còn `✗`. Dòng `!` là cảnh báo: đọc lại, thấy đúng thì giữ nguyên. Rồi commit:
 
 ```bash
 git add README.md ngay-22/
 git commit -m "Case 1 và Snapshot"
 git push
 ```
+
+Làm trên GitHub web: mở tab **Preview** xem bảng hiện đủ 2 cột và không còn ô trống, rồi bấm **Commit changes** là đủ.
+
+Hết giờ mà Harm Map case 1 chưa xong: ưu tiên đủ trường 1–6 và ghi trung thực trường 7–10, để kịp sang Bài tập 2. Không bỏ phần nguồn ở Brief Case.
 
 Tránh: chấm Scale bằng "Lớn" vì cảm thấy công ty lớn; ghi "Layer: Model" khi nguồn không nói gì về model; chỉ liệt kê người dùng trực tiếp ở trường 2.
 
