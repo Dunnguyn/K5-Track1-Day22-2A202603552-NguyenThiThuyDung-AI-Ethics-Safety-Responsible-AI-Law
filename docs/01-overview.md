@@ -15,7 +15,7 @@ Phần lý thuyết đã cho bạn công cụ: 8 kiểu lỗi, system map, harm 
 | Bài tập | Hình thức | Bạn làm gì |
 |---|---|---|
 | Bài tập 1 · 52 phút | Cá nhân | Chọn 1 ngành, chấm Industry Risk Snapshot, tìm case AI có thật trong ngành đó, phân tích bằng Brief Case và Harm Map Worksheet. Trên lớp làm xong **case 1**; case 2–3 làm tiếp ở nhà. |
-| Bài tập 2 · 40 phút | Theo bàn | Mỗi người chia sẻ case của mình. Cả bàn tìm pattern chung giữa các ngành, chốt một bảng tổng hợp ngắn, **mỗi người** đưa vào file của mình. |
+| Bài tập 2 · 40 phút | Theo bàn | Mỗi người chia sẻ ngành và case của mình. Cả bàn tổng hợp theo ngành, trả lời bốn câu hỏi để tìm pattern chung, chốt một bảng tổng hợp ngắn; **mỗi người** đưa vào file của mình. |
 
 Mỗi case đi qua hai artifact theo thứ tự:
 
@@ -32,7 +32,7 @@ Industry Risk Snapshot  →  Brief Case (7 mục, có nguồn)  →  Harm Map Wo
 | Mục 2 Industry Risk Snapshot | 4 dòng, mỗi dòng có đánh giá và lý do | 15 |
 | Mục 3–5 Brief Case | Case 1–2 có thật, cùng ngành, đủ 7 mục, mỗi số liệu có nguồn (case 3 không tính điểm) | 25 |
 | Mục 3–5 Harm Map Worksheet | Đủ 11 trường mỗi case, chấm có căn cứ hoặc ghi "Chưa đủ dữ liệu để đánh giá" | 35 |
-| Mục 6 Bảng tổng hợp của bàn | 4 kết luận, mỗi kết luận có case dẫn chứng | 15 |
+| Mục 6 Bảng tổng hợp của bàn | Phần A theo ngành (5 cột); phần B 4 kết luận, mỗi kết luận có case dẫn chứng | 15 |
 | AI log | Việc AI làm, việc bạn làm, bạn kiểm lại thế nào | 5 |
 
 Chi tiết từng mức điểm ở [RUBRIC.md](../RUBRIC.md). Bài chấm cách bạn dùng bằng chứng: ghi trung thực "Chưa đủ dữ liệu để đánh giá" vẫn đủ điểm; chấm bằng cảm tính thì không.

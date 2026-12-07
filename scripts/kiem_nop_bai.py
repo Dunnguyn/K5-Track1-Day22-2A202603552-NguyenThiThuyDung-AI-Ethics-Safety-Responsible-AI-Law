@@ -147,8 +147,22 @@ def kiem_bang_ban():
     for nhan in ["Bàn số", "Thành viên và ngành"]:
         if la_trong(gia_tri_nhan(text, nhan)):
             loi(f"chưa điền '{nhan}'"); so_loi += 1
+    # Phần A (theo ngành) nằm trước tiêu đề "## B", phần B (bốn câu hỏi) nằm sau.
+    tach = re.split(r"^##\s*B\b.*$", text, maxsplit=1, flags=re.M)
+    phan_a, phan_b = (tach[0], tach[1]) if len(tach) == 2 else (text, text)
+    cot_a = ["Ngành", "Mức độ high stakes", "Harm hay lặp lại", "Layer hay bắt đầu lỗi",
+             "Human in the loop hoặc guardrail"]
+    dong_a = [h for h in cac_dong_bang(phan_a) if len(h) >= 5 and h[0].replace("*", "") != "Ngành"]
+    da_dien = [h for h in dong_a if any(not la_trong(o) for o in h[:5])]
+    if not da_dien:
+        loi("phần A (tổng hợp theo ngành) chưa có dòng nào"); so_loi += 1
+    for h in da_dien:
+        thieu = [cot_a[i] for i in range(5) if la_trong(h[i])]
+        if thieu:
+            ten = bo_comment(h[0]) or "(chưa ghi ngành)"
+            loi(f"phần A, dòng {ten}: thiếu {', '.join(thieu)}"); so_loi += 1
     cau_hoi = ["high-stakes hơn", "hay lặp lại", "hay bắt đầu lỗi", "human-in-the-loop"]
-    hang = cac_dong_bang(text)
+    hang = cac_dong_bang(phan_b)
     for ch in cau_hoi:
         h = next((o for o in hang if ch.replace("-", " ") in o[0].replace("-", " ").lower()), None)
         if h is None:
@@ -159,7 +173,10 @@ def kiem_bang_ban():
             chu_y(f"câu '{h[0]}': ghi tên case cụ thể, không ghi chung chung như "
                   "'nhiều case', 'theo slide'")
     if so_loi == 0:
-        dat("đủ 4 câu, đã điền kết luận và cột case dẫn chứng (script không kiểm nội dung)")
+        dat(f"phần A {len(da_dien)} ngành đủ 5 cột; phần B đủ 4 câu, đã điền kết luận và case dẫn chứng "
+            "(script không kiểm nội dung)")
+        if len(da_dien) == 1:
+            chu_y("phần A chỉ có một ngành: kiểm lại đã ghi ngành của mọi thành viên chưa")
     return so_loi
 
 

@@ -29,6 +29,6 @@ K5-Track1-Day22-2501234-NguyenVanAn-AI-Ethics-Safety-Responsible-AI-Law/
     └── AI_SUPPORT_LOG.md
 ```
 
-Bảng tổng hợp là kết quả chung của bàn, nhưng **mỗi người** chép vào `6-bang-tong-hop-ban.md` của repo mình và tự nộp link repo của mình.
+Bảng tổng hợp (phần A và B) là kết quả chung của bàn, nhưng **mỗi người** chép vào `6-bang-tong-hop-ban.md` của repo mình và tự nộp link repo của mình.
 
 Mở link repo bằng cửa sổ ẩn danh trước khi nộp để chắc chắn giảng viên đọc được. Không đưa thông tin cá nhân của người khác vào repo Public; họ tên và mã học viên của bạn ở mục 1 thì cần có.

@@ -38,8 +38,8 @@ Câu hỏi tự soi và tiêu chí chấm nằm ở [RUBRIC.md](../RUBRIC.md). C
 | 25–37 | 02:40–02:52 | Bước 3a · Brief Case case 1 |
 | 37–52 | 02:52–03:07 | Bước 3b · Harm Map case 1 |
 | 52–55 | 03:07–03:10 | Tự kiểm, commit |
-| 55–67 | 03:10–03:22 | Bài tập 2 · Mỗi người chia sẻ case |
-| 67–82 | 03:22–03:37 | Bài tập 2 · Thảo luận, chốt bảng |
+| 55–67 | 03:10–03:22 | Bài tập 2 · Mỗi người chia sẻ case, cả bàn điền phần A |
+| 67–82 | 03:22–03:37 | Bài tập 2 · Thảo luận bốn câu hỏi, chốt phần B |
 | 82–92 | 03:37–03:47 | Bài tập 2 · 2–3 bàn trình bày |
 | 92–95 | 03:47–03:50 | Giảng viên chốt |
 | 95–105 | 03:50–04:00 | Tổng kết buổi học |
